@@ -38,6 +38,12 @@ The base scenario assumes:
 - A one-month planning period
 - A 30% minimum service rate in the balanced scenario
 
+
+## Dashboard Preview
+
+![Toyota Production Allocation Dashboard](Dashboard.png)
+
+
 ## Scenario Results
 
 | Scenario | Produced Vehicles | Total Contribution | Unmet Demand | Waiting Burden | Minimum Service |
